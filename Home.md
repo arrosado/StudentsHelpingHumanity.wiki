@@ -1,4 +1,4 @@
-Welcome to the StudentsHelpingHumanity wiki!
+Welcome to the Students Helping Humanity page!
 
 The Students Helping Humanity work is licensed under the following : 
 
